@@ -1,0 +1,169 @@
+body {
+  background-color: #3cea96;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  margin: 0;
+}
+
+.container {
+  background-color: #666666;
+  padding: 30px 40px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* To-Do List */
+h1 {
+  margin-bottom: 20px;
+  font-weight: normal;
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 50px 0 0 50px;
+  outline: none;
+}
+
+#addTaskBtn {
+  background-color: #f06969;
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 0 50px 50px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#addTaskBtn:hover {
+  background-color: #d95454;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#taskList li {
+  background-color: #555555;
+  padding: 12px 20px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#taskList li.completed {
+  text-decoration: line-through;
+  color: #bbbbbb;
+}
+
+.task-text {
+  flex: 1;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: transparent;
+  border: none;
+  color: #f06969;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 15px;
+  transition: color 0.3s ease;
+}
+
+.delete-btn:hover {
+  color: #d95454;
+}
+
+/* Kalkulator */
+.calculator {
+  background-color: #555555;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.calculator h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: normal;
+  text-align: center;
+}
+
+#calcDisplay {
+  width: 100%;
+  height: 50px;
+  text-align: right;
+  font-size: 24px;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 5px 15px;
+  background-color: #4a4a4a;
+  color: white;
+  pointer-events: none;
+}
+
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background-color: #777777;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  color: white;
+  padding: 15px 0;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #f06969;
+  color: white;
+}
+
+.operator {
+  background-color: #f06969;
+}
+
+.operator:hover {
+  background-color: #d95454;
+}
+
+.equal {
+  background-color: #f06969;
+  grid-column: span 1;
+}
+
+.equal:hover {
+  background-color: #d95454;
+}
+
+/* Tombol 0 lebih panjang */
+.zero {
+  grid-column: span 2;
+}

@@ -1,0 +1,47 @@
+body {
+  background-color: #58e1ee; 
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.kata-hari-ini-container {
+  background-color: #1442c2; 
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 300px;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-weight: normal;
+}
+
+.generate-btn {
+  background-color: #08458b; 
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: background-color 0.3s ease;
+}
+
+.generate-btn:hover {
+  background-color: #4a8ef5;
+}
+
+p {
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+  max-width: 250px;
+  margin: 0 auto;
+}
